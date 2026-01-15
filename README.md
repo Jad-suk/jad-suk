@@ -13,6 +13,6 @@ Control, robotics, embedded systems, SLAM, AI & power systems
 
 📂 Project Portfolio: [github.com/Jad-suk/project-portfolio](https://github.com/Jad-suk/project-portfolio)
 
-📫 Contact: jad7sukkarieh@gmail.com | +961 81-027518
+📫 Contact: jad7sukkarieh@gmail.com 
 
 🔭 Currently learning: Power electronics and distribution systems
