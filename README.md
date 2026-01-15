@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Jad 👋
 
-<!--
-**Jad-suk/jad-suk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical & Computer Engineering student  
+Control, robotics, embedded systems, SLAM, AI & power systems
 
-Here are some ideas to get you started:
+## Key Skills
+- Control Systems & Robotics
+- Embedded Systems Development
+- SLAM & State Estimation
+- AI & Machine Learning
+- Power-System Modeling & Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 Check out my project portfolio: [github.com/Jad-suk/project-portfolio](https://github.com/Jad-suk/project-portfolio)
+
