@@ -15,4 +15,4 @@ Control, robotics, embedded systems, SLAM, AI & power systems
 
 📫 Contact: jad7sukkarieh@gmail.com 
 
-🔭 Currently learning: Power electronics and distribution systems
+🔭 Currently learning: Power electronics, distribution systems and Consulting fundamentals
