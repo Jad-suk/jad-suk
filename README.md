@@ -7,8 +7,12 @@ Control, robotics, embedded systems, SLAM, AI & power systems
 - Control Systems & Robotics
 - Embedded Systems Development
 - SLAM & State Estimation
-- AI & Machine Learning
+- AI Applications
 - Power-System Modeling & Analysis
 
-📂 Check out my project portfolio: [github.com/Jad-suk/project-portfolio](https://github.com/Jad-suk/project-portfolio)
 
+📂 Project Portfolio: [github.com/Jad-suk/project-portfolio](https://github.com/Jad-suk/project-portfolio)
+
+📫 Contact: jad7sukkarieh@gmail.com | +961 81-027518
+
+🔭 Currently learning: Power electronics and distribution systems
